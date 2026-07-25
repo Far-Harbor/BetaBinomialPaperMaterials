@@ -12,7 +12,7 @@ The repository includes real-world comparative examples using contraceptive care
 ## Authors
 * **Samuel Field** 
 * **Fei Dong** 
-* **Eric Booth** [github](www.github.com/ericabooth)
+* **Eric A. Booth** (eric.a.booth@gmail.com) [github](https://github.com/ericabooth)
 * **Philip Hastings**
 * Pat Malone
 
