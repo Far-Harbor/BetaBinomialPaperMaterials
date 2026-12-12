@@ -1,7 +1,12 @@
 
 # BetaBinomialPaperMaterials
 
-This repository contains the pre-print manuscript and accompanying R code for the methodological paper **"Rethinking 'Signal-To-Noise': A Coherent Beta-Binomial Reliability Formulation for Assessing Quality Measures"**. 
+This repository contains the pre-print manuscript and accompanying R code for the methodological paper **"Rethinking 'Signal-To-Noise': A Coherent Beta-Binomial Reliability Formulation for Assessing Quality Measures"**.
+
+**Published:** Field, S., Malone, P., Dong, F., Booth, E., and Hastings, P. (2026). Rethinking "signal-to-noise": a coherent beta-binomial reliability formulation for assessing quality measures. *Health Services and Outcomes Research Methodology*. https://doi.org/10.1007/s10742-026-00403-x
+
+**Stata:** the [`rateshrink`](https://github.com/ericabooth/rateshrink-stata-public) command (version 0.2.0 or later) computes the proposed reliability (`rel()`), the Adams (2009) reliability for comparison (`adams()`), the probability that a unit's true rate is below a threshold (`threshold()` with `pbelow()`), and the caseload needed for a target reliability (`minrel()`).
+
 
 The paper derives and advocates for an alternative beta-binomial reliability formulation that aligns with classical test theory (CTT). This formulation provides a more mathematically coherent and stable alternative to the widely used Adams (2009) "signal-to-noise" approach. The methodology is particularly relevant for assessing health care quality measures used in provider profiling and pay-for-performance programs. 
 
@@ -10,11 +15,11 @@ The repository includes real-world comparative examples using contraceptive care
 ---
 
 ## Authors
-* **Samuel Field** 
-* **Fei Dong** 
+* **Samuel Field**
+* **Patrick Malone**
+* **Fei Dong**
 * **Eric A. Booth** (eric.a.booth@gmail.com) [github](https://github.com/ericabooth)
 * **Philip Hastings**
-* Pat Malone
 
 **Affiliation**: Far Harbor, LLC, Austin, TX, United States of America.
 
@@ -23,7 +28,7 @@ The repository includes real-world comparative examples using contraceptive care
 ## Repository Contents
 
 ### Manuscript
-* **`Round 2_Revise_Resubmit_A Coherent Beta-Binomial Reliability Formulation for Assessing Quality Measures_05062026.pdf`**: The full pre-print manuscript. It outlines the mathematical derivations equating the proposed reliability formulation to the Empirical Bayes (EB) shrinkage factor and provides empirical comparisons against the Adams (2009) approach.
+* **`Round 2_Revise_Resubmit_A Coherent Beta-Binomial Reliability Formulation for Assessing Quality Measures_05062026.pdf`**: The pre-print manuscript (the published version is at the DOI above). It outlines the mathematical derivations equating the proposed reliability formulation to the Empirical Bayes (EB) shrinkage factor and provides empirical comparisons against the Adams (2009) approach.
 
 ### R Code & Tools
 * **`beta_rel_method.R`**: An R script containing the `beta_rel` function. This function estimates the beta-binomial model and calculates the proposed reliability statistic for cluster-level data (e.g., clinics, counties, or providers). It outputs a merged dataset containing the original data and the calculated reliability.
