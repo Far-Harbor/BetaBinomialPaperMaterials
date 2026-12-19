@@ -3,7 +3,7 @@
 
 This repository contains the pre-print manuscript and accompanying R code for the methodological paper **"Rethinking 'Signal-To-Noise': A Coherent Beta-Binomial Reliability Formulation for Assessing Quality Measures"**.
 
-**Published:** Field, S., Malone, P., Dong, F., Booth, E., and Hastings, P. (2026). Rethinking "signal-to-noise": a coherent beta-binomial reliability formulation for assessing quality measures. *Health Services and Outcomes Research Methodology*. https://doi.org/10.1007/s10742-026-00403-x
+**Published:** Field, S., Malone, P., Dong, F., **Booth, E.**, and Hastings, P. (2026). Rethinking "signal-to-noise": a coherent beta-binomial reliability formulation for assessing quality measures. *Health Services and Outcomes Research Methodology*. https://doi.org/10.1007/s10742-026-00403-x
 
 ## Stata implementation: rateshrink
 
@@ -20,11 +20,11 @@ In R, the functions below compute the proposed reliability (`beta_rel`) and the 
 
 Please cite the paper when you use these methods:
 
-> Field, S., Malone, P., Dong, F., Booth, E., and Hastings, P. (2026). Rethinking "signal-to-noise": a coherent beta-binomial reliability formulation for assessing quality measures. *Health Services and Outcomes Research Methodology*. https://doi.org/10.1007/s10742-026-00403-x
+> Field, S., Malone, P., Dong, F., **Booth, E.**, and Hastings, P. (2026). Rethinking "signal-to-noise": a coherent beta-binomial reliability formulation for assessing quality measures. *Health Services and Outcomes Research Methodology*. https://doi.org/10.1007/s10742-026-00403-x
 
 If you use the Stata command, please also cite `rateshrink`:
 
-> Booth, E. A. (2026). *rateshrink: Stata module for empirical-Bayes shrinkage of noisy small-denominator rates*, version 0.2.0. https://github.com/ericabooth/rateshrink-stata-public
+> **Booth, E. A.** (2026). *rateshrink: Stata module for empirical-Bayes shrinkage of noisy small-denominator rates*, version 0.2.0. https://github.com/ericabooth/rateshrink-stata-public
 
 
 The paper derives and advocates for an alternative beta-binomial reliability formulation that aligns with classical test theory (CTT). This formulation provides a more mathematically coherent and stable alternative to the widely used Adams (2009) "signal-to-noise" approach. The methodology is particularly relevant for assessing health care quality measures used in provider profiling and pay-for-performance programs. 
